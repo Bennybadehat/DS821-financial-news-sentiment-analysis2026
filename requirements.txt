@@ -1,0 +1,8 @@
+pandas
+numpy
+langdetect
+huggingface_hub
+scikit-learn
+matplotlib
+scipy
+jupyterlab
