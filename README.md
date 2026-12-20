@@ -11,7 +11,7 @@ Comparing Fin-Pythia, FinBERT and a Naive Bayes model for financial news sentime
 ## Setup
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/Bennybadehat/DS821-financial-news-sentiment-analysis2026
 cd DS821-financial-news-sentiment-analysis
 python -m venv ds821-env
 ds821-env\Scripts\Activate.ps1
